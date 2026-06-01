@@ -1,0 +1,13 @@
+C:\Users\utente\Desktop\Computer\Developing\Progetti\ZeroMixer\Project\ZeroMixer\bin\Debug\ZeroMixer.exe.config
+C:\Users\utente\Desktop\Computer\Developing\Progetti\ZeroMixer\Project\ZeroMixer\bin\Debug\ZeroMixer.exe
+C:\Users\utente\Desktop\Computer\Developing\Progetti\ZeroMixer\Project\ZeroMixer\bin\Debug\ZeroMixer.pdb
+C:\Users\utente\Desktop\Computer\Developing\Progetti\ZeroMixer\Project\ZeroMixer\obj\Debug\ZeroMixer.Properties.Resources.resources
+C:\Users\utente\Desktop\Computer\Developing\Progetti\ZeroMixer\Project\ZeroMixer\obj\Debug\ZeroMixer.csproj.GenerateResource.cache
+C:\Users\utente\Desktop\Computer\Developing\Progetti\ZeroMixer\Project\ZeroMixer\obj\Debug\ZeroMixer.exe
+C:\Users\utente\Desktop\Computer\Developing\Progetti\ZeroMixer\Project\ZeroMixer\obj\Debug\ZeroMixer.pdb
+C:\Users\utente\Desktop\Computer\Developing\Progetti\ZeroMixer\Project\ZeroMixer\bin\Debug\NAudio.dll
+C:\Users\utente\Desktop\Computer\Developing\Progetti\ZeroMixer\Project\ZeroMixer\bin\Debug\NAudio.xml
+C:\Users\utente\Desktop\Computer\Developing\Progetti\ZeroMixer\Project\ZeroMixer\obj\Debug\ZeroMixer.csproj.CopyComplete
+C:\Users\utente\Desktop\Computer\Developing\Progetti\ZeroMixer\Project\ZeroMixer\obj\Debug\MainForm.resources
+C:\Users\utente\Desktop\Computer\Developing\Progetti\ZeroMixer\Project\ZeroMixer\obj\Debug\ZeroMixer.csprojAssemblyReference.cache
+C:\Users\utente\Desktop\Computer\Developing\Progetti\ZeroMixer\Project\ZeroMixer\obj\Debug\ZeroMixer.csproj.CoreCompileInputs.cache
